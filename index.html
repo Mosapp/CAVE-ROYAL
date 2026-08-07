@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cave Royal | Boissons fraîches</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+
+        <div class="logo">
+
+            <img src="assets/images/logo.png" alt="Cave Royal">
+
+            <span>Cave Royal</span>
+
+        </div>
+
+
+
+        <nav>
+
+            <a href="index.html">Accueil</a>
+            <a href="#">Catalogue</a>
+            <a href="#">Promotions</a>
+            <a href="#">Contact</a>
+
+        </nav>
+
+
+
+        <a href="panier.html" class="cart">
+
+            🛒 Panier (<span id="cart-count">0</span>)
+
+        </a>
+
+
+
+        <button class="menu-toggle" id="menuBtn" aria-label="Menu">
+
+
+    </header>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+
+
+    <section class="hero-premium">
+
+
+        <div class="hero-overlay"></div>
+
+
+        <div class="hero-container">
+
+
+            <div class="hero-text">
+
+
+
+
+
+
+                <h1>
+
+                    La cave
+                    <span>des ROIS</span>
+
+                    <br>
+
+                    Chez nous le client est ROI
+
+                </h1>
+
+
+
+                <p>
+
+                    Découvrez nos boissons fraîches,
+                    bières, jus, eaux et boissons premium.
+                    Disponible en gros et au détail.
+
+                </p>
+
+
+
+
+                <div class="hero-actions">
+
+
+                    <a href="#" class="btn-primary">
+
+                        Commander maintenant
+
+                    </a>
+
+
+
+                    <a href="#" class="btn-outline">
+
+                        Voir les produits
+
+                    </a>
+
+
+                </div>
+
+
+
+
+
+
+                <div class="stats">
+
+
+                    <div>
+
+                        <strong>
+                            500+
+                        </strong>
+
+                        <small>
+                            Produits
+                        </small>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <strong>
+                            24h
+                        </strong>
+
+                        <small>
+                            Disponibilité
+                        </small>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <strong>
+                            100%
+                        </strong>
+
+                        <small>
+                            Fraîcheur
+                        </small>
+
+                    </div>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+
+    <section class="categories">
+
+
+        <h2>
+            Nos catégories
+        </h2>
+
+
+
+        <div class="category-grid">
+
+
+
+            <div class="category">
+
+                🥤
+
+                <h3>
+                    Soft Drinks
+                </h3>
+
+            </div>
+
+
+
+
+            <div class="category">
+
+                🍺
+
+                <h3>
+                    Bières
+                </h3>
+
+            </div>
+
+
+
+
+
+            <div class="category">
+
+                🍋
+
+                <h3>
+                    Cody's Citron
+                </h3>
+
+            </div>
+
+
+
+
+
+            <div class="category">
+
+                💧
+
+                <h3>
+                    Eaux
+                </h3>
+
+            </div>
+
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- ================= PRODUITS ================= -->
+
+
+    <section class="products">
+
+
+        <h2>
+            Produits populaires
+        </h2>
+
+
+
+
+        <div class="product-grid">
+
+            <div class="product-grid" id="home-products">
+
+            </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+
+    <footer>
+
+
+        <div class="footer-content">
+
+
+            <h3>
+                Cave Royal 🍋
+            </h3>
+
+
+            <p>
+
+                Vos boissons préférées,
+                livrées avec fraîcheur.
+
+            </p>
+
+
+            <p>
+
+                © 2026 Cave Royal -
+                Tous droits réservés
+
+            </p>
+
+
+
+        </div>
+
+
+
+    </footer>
+
+
+
+
+
+
+
+    <script src="assets/js/app.js"></script>
+
+    <script src="assets/js/products.js"></script>
+
+
+    <script>
+
+
+        const home =
+            document.getElementById("home-products");
+
+
+
+        products.slice(0, 4).forEach(product => {
+
+
+            home.innerHTML += `
+
+
+<a href="produit.html?id=${product.id}" class="product-link">
+
+
+<div class="card">
+
+
+<img src="${product.image}">
+
+
+<h3>
+${product.name}
+</h3>
+
+
+<p>
+${product.description}
+</p>
+
+
+<strong>
+${product.price} FCFA
+</strong>
+
+
+</div>
+
+
+</a>
+
+
+
+`;
+
+
+        });
+
+
+    </script>
+</body>
+
+
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mon panier | Cave Royal</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img src="assets/images/logo.png" alt="Cave Royal">
+
+            <span>Cave Royal</span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+            <a href="catalogue.html">
+                Catalogue
+            </a>
+
+            <a href="panier.html">
+                Panier
+            </a>
+
+        </nav>
+
+
+    </header>
+
+
+
+    <!-- ================= PANIER ================= -->
+
+    <main class="cart-page">
+
+
+        <div class="cart-header">
+
+            <span class="cart-badge">
+                CAVE ROYAL
+            </span>
+
+            <h1>
+                Mon panier
+            </h1>
+
+            <p>
+                Vérifiez votre commande avant de la valider.
+            </p>
+
+        </div>
+
+
+
+        <div class="cart-layout">
+
+
+            <!-- ================= LISTE PRODUITS ================= -->
+
+            <section class="cart-products">
+
+
+                <div class="cart-products-header">
+
+                    <h2>
+                        Votre sélection
+                    </h2>
+
+                    <span id="cart-count">
+                        0 article
+                    </span>
+
+                </div>
+
+
+
+                <div id="cart-container" class="cart-container"></div>
+
+
+
+                <!-- PANIER VIDE -->
+
+                <div id="empty-cart" class="empty-cart">
+
+                    <div class="empty-cart-icon">
+                        🛒
+                    </div>
+
+                    <h2>
+                        Votre panier est vide
+                    </h2>
+
+                    <p>
+                        Découvrez nos boissons et ajoutez vos produits préférés.
+                    </p>
+
+                    <a href="catalogue.html" class="btn-primary">
+                        Voir le catalogue
+                    </a>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ================= RESUME ================= -->
+
+            <aside class="cart-summary">
+
+
+                <h2>
+                    Résumé
+                </h2>
+
+
+
+                <div class="summary-line">
+
+                    <span>
+                        Sous-total
+                    </span>
+
+                    <strong id="cart-subtotal">
+                        0 F
+                    </strong>
+
+                </div>
+
+
+
+                <div class="summary-line">
+
+                    <span>
+                        Livraison
+                    </span>
+
+                    <strong>
+                        À retirer en boutique
+                    </strong>
+
+                </div>
+
+
+
+                <div class="summary-separator"></div>
+
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="cart-total">
+                        0 F
+                    </strong>
+
+                </div>
+
+
+
+                <button id="checkout-btn" class="checkout-btn">
+
+                    Passer la commande
+
+                </button>
+
+
+
+                <a href="catalogue.html" class="continue-shopping">
+
+                    ← Continuer mes achats
+
+                </a>
+
+
+            </aside>
+
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>
+                Cave Royal 🍋
+            </h3>
+
+            <p>
+                Vos boissons préférées,
+                disponibles en gros et au détail.
+            </p>
+
+            <div class="footer-bottom">
+
+                © 2026 Cave Royal -
+                Tous droits réservés
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="assets/js/panier.js"></script>
+
+</body>
+
+</html>
